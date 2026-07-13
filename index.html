@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        <i class="fa-brands fa-js"></i>
+        <h2>Savol va Javob</h2>
+    </div>
+
+    <button id="themeBtn">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+
+</header>
+
+
+<div class="container">
+
+    <div class="quiz-card">
+
+        <div class="progress-box">
+
+            <span id="questionNumber">
+                Question 1 / 20
+            </span>
+
+            <div class="progress">
+
+                <div id="progressBar"></div>
+
+            </div>
+
+        </div>
+
+
+        <h2 id="question">
+            Loading...
+        </h2>
+
+
+        <div id="answers">
+
+            <!-- JavaScript -->
+
+        </div>
+
+
+        <p id="message"></p>
+
+
+        <div class="buttons">
+
+            <button id="checkBtn">
+
+                Check Answer
+
+            </button>
+
+            <button id="nextBtn">
+
+                Next Question
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div id="result">
+
+    <div class="result-card">
+
+        <i class="fa-solid fa-trophy trophy"></i>
+
+        <h1>Quiz Finished!</h1>
+
+        <h2 id="scoreText"></h2>
+
+        <button onclick="location.reload()">
+
+            Restart Quiz
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
